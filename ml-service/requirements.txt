@@ -1,0 +1,9 @@
+flask
+flask-cors
+pandas
+numpy
+joblib
+python-dotenv
+scikit-learn
+spacy
+pypdf

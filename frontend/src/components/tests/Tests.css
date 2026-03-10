@@ -1,0 +1,94 @@
+.tests {
+  padding: 40px 0;
+}
+
+.tests-header-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.tests-header-actions h1 {
+  margin: 0;
+  color: #333;
+}
+
+.tests-list {
+  display: grid;
+  gap: 20px;
+}
+
+.test-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.test-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 15px;
+}
+
+.test-header h3 {
+  color: #007bff;
+  margin: 0;
+}
+
+.test-header .btn-danger {
+  margin-left: 10px;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+}
+
+.attempted-badge {
+  background: #d4edda;
+  color: #155724;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.test-description {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.test-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 15px;
+  color: #666;
+  font-size: 14px;
+}
+
+.test-result {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.test-result .passed {
+  color: #155724;
+  font-weight: 600;
+}
+
+.test-result .failed {
+  color: #721c24;
+  font-weight: 600;
+}
+
+.no-tests {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}

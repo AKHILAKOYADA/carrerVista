@@ -1,0 +1,5 @@
+node_modules/
+mongodb/
+*.pdb
+*.exe
+.cache/

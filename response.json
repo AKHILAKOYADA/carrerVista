@@ -1,0 +1,136 @@
+{
+  "aptitude": [
+    {
+      "correctAnswer": 1,
+      "marks": 1,
+      "options": [
+        "15km",
+        "30km",
+        "60km",
+        "120km"
+      ],
+      "question": "If a train travels 60km/h, how far does it go in 30 mins?"
+    },
+    {
+      "correctAnswer": 1,
+      "marks": 1,
+      "options": [
+        "7",
+        "25",
+        "12",
+        "49"
+      ],
+      "question": "If x=3 and y=4, what is x^2 + y^2?"
+    },
+    {
+      "correctAnswer": 1,
+      "marks": 1,
+      "options": [
+        "35",
+        "45",
+        "55",
+        "65"
+      ],
+      "question": "If a triangle has angles 90 and 45, what is the third angle?"
+    },
+    {
+      "correctAnswer": 0,
+      "marks": 1,
+      "options": [
+        "$100",
+        "$96",
+        "$80",
+        "$110"
+      ],
+      "question": "A shopkeeper sold an item for $120 with a 20% profit. What was the cost price?"
+    },
+    {
+      "correctAnswer": 0,
+      "marks": 1,
+      "options": [
+        "8",
+        "12",
+        "16",
+        "10"
+      ],
+      "question": "Solve for x: 2x + 10 = 26"
+    },
+    {
+      "correctAnswer": 0,
+      "marks": 1,
+      "options": [
+        "setState",
+        "updateState",
+        "changeState",
+        "modState"
+      ],
+      "question": "Which method is used to update state?"
+    },
+    {
+      "correctAnswer": 2,
+      "marks": 1,
+      "options": [
+        "60",
+        "100",
+        "120",
+        "150"
+      ],
+      "question": "What is 5! (5 factorial)?"
+    },
+    {
+      "correctAnswer": 2,
+      "marks": 1,
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "question": "What is the square root of 144?"
+    },
+    {
+      "correctAnswer": 1,
+      "marks": 1,
+      "options": [
+        "20",
+        "30",
+        "40",
+        "50"
+      ],
+      "question": "What is 15% of 200?"
+    },
+    {
+      "correctAnswer": 1,
+      "marks": 1,
+      "options": [
+        "28",
+        "30",
+        "32",
+        "36"
+      ],
+      "question": "What is the next number in the series: 2, 6, 12, 20, ...?"
+    }
+  ],
+  "interview": [
+    {
+      "category": "hr",
+      "q": "Where do you see yourself in 5 years?"
+    },
+    {
+      "category": "hr",
+      "q": "How do you handle conflict in a team?"
+    },
+    {
+      "category": "technical",
+      "q": "What is the difference between list and tuple?"
+    },
+    {
+      "category": "technical",
+      "q": "What is Prop Drilling?"
+    },
+    {
+      "category": "technical",
+      "q": "What is the purpose of the \"self\" keyword?"
+    }
+  ]
+}

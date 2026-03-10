@@ -1,0 +1,132 @@
+.students-manager {
+    padding: 20px 0;
+}
+
+.students-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.students-header h1 {
+    margin: 0;
+    color: var(--text-main);
+    font-weight: 800;
+}
+
+.search-box input {
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--glass-border);
+    background-color: white;
+    color: var(--text-main);
+    width: 300px;
+    font-size: 1rem;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.2s ease;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(var(--primary-rgb), 0.1);
+}
+
+.students-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--glass-border);
+}
+
+.students-table th,
+.students-table td {
+    padding: 1.25rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--bg-body);
+}
+
+.students-table th {
+    background-color: var(--bg-body);
+    color: var(--text-muted);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+}
+
+.students-table tr:hover {
+    background-color: rgba(var(--primary-rgb), 0.02);
+}
+
+.student-name {
+    display: flex;
+    flex-direction: column;
+}
+
+.student-name strong {
+    color: var(--text-main);
+    font-weight: 600;
+}
+
+.student-name span {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.prob-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: inline-block;
+    text-transform: uppercase;
+}
+
+.prob-badge.high {
+    background-color: rgba(79, 70, 229, 0.1);
+    color: var(--primary);
+}
+
+.prob-badge.medium {
+    background-color: rgba(245, 158, 11, 0.1);
+    color: #b45309;
+}
+
+.prob-badge.low {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: #dc2626;
+}
+
+.btn-link {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-link:hover {
+    text-decoration: underline;
+    color: var(--primary-dark);
+}
+
+.text-center {
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .students-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+}

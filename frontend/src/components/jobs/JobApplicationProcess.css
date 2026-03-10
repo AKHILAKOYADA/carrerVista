@@ -1,0 +1,632 @@
+/* ─────────────────────────────────────────────── */
+/*  JobApplicationProcess — Premium Styling       */
+/* ─────────────────────────────────────────────── */
+
+.process-container {
+    background: white;
+    padding: 2.5rem 3rem 3rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    max-width: 900px;
+    margin: 3rem auto;
+}
+
+.process-header h1 {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    color: var(--text-main);
+    font-weight: 800;
+    font-size: 1.55rem;
+}
+
+/* ── Progress Stepper ────────────────────────── */
+.progress-bar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 3rem;
+    position: relative;
+    padding: 0 1rem;
+}
+
+.progress-bar::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    width: 80%;
+    height: 3px;
+    background: #e2e8f0;
+    z-index: 0;
+    border-radius: 2px;
+}
+
+.step {
+    background: white;
+    padding: 0.6rem 1.75rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 25px;
+    font-weight: 700;
+    color: var(--text-muted);
+    position: relative;
+    z-index: 1;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    font-size: 0.88rem;
+}
+
+.step.active {
+    border-color: var(--primary);
+    background: linear-gradient(135deg, var(--primary), #ea580c);
+    color: white;
+    box-shadow: 0 4px 14px rgba(249, 115, 22, 0.35);
+    transform: scale(1.04);
+}
+
+/* ── Step Content ────────────────────────────── */
+.step-content {
+    animation: fadeIn 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.step-content h2 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 0.35rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.step-content h2::before {
+    content: '🧠';
+    font-size: 1.3rem;
+}
+
+.step-content>p {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    margin-bottom: 1.8rem;
+    line-height: 1.5;
+}
+
+/* ── Aptitude Question Cards ─────────────────── */
+.mock-test {
+    background: linear-gradient(135deg, #fffbf5 0%, #fff7ed 100%);
+    border: 1px solid rgba(249, 115, 22, 0.12);
+    border-radius: 14px;
+    padding: 1.5rem 1.75rem;
+    margin-bottom: 1.25rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.mock-test::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(180deg, #f97316, #fb923c);
+    border-radius: 4px 0 0 4px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.mock-test:hover {
+    border-color: rgba(249, 115, 22, 0.28);
+    box-shadow: 0 4px 20px rgba(249, 115, 22, 0.08);
+    transform: translateY(-1px);
+}
+
+.mock-test:hover::before {
+    opacity: 1;
+}
+
+.mock-test>p {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 1rem;
+    line-height: 1.55;
+}
+
+.mock-test>p strong {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primary), #ea580c);
+    color: white;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    margin-right: 0.65rem;
+    letter-spacing: -0.02em;
+    box-shadow: 0 2px 6px rgba(249, 115, 22, 0.25);
+}
+
+/* ── Custom Radio Options ────────────────────── */
+.options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+}
+
+@media (max-width: 600px) {
+    .options {
+        grid-template-columns: 1fr;
+    }
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.7rem 1rem;
+    background: white;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: #334155;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    user-select: none;
+}
+
+.radio-label:hover {
+    border-color: var(--primary);
+    background: rgba(249, 115, 22, 0.04);
+    box-shadow: 0 2px 8px rgba(249, 115, 22, 0.08);
+}
+
+/* Hide native radio & create custom */
+.radio-label input[type="radio"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #cbd5e1;
+    border-radius: 50%;
+    margin: 0;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.radio-label input[type="radio"]::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    background: var(--primary);
+    border-radius: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.radio-label input[type="radio"]:checked {
+    border-color: var(--primary);
+}
+
+.radio-label input[type="radio"]:checked::after {
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.radio-label:has(input[type="radio"]:checked) {
+    border-color: var(--primary);
+    background: rgba(249, 115, 22, 0.06);
+    color: #1e293b;
+    font-weight: 600;
+    box-shadow: 0 2px 10px rgba(249, 115, 22, 0.12);
+}
+
+/* ── Submit Button (within aptitude form) ────── */
+.step-content form>button[type="submit"] {
+    display: block;
+    width: 100%;
+    padding: 0.9rem 2rem;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--primary), #ea580c);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 14px rgba(249, 115, 22, 0.25);
+    margin-top: 1.5rem;
+    letter-spacing: 0.02em;
+}
+
+.step-content form>button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(249, 115, 22, 0.35);
+}
+
+.step-content form>button[type="submit"]:active {
+    transform: translateY(0);
+}
+
+/* ── Shimmer Loading ─────────────────────────── */
+.shimmer-container {
+    padding: 1rem 0;
+}
+
+.shimmer-item.skeleton {
+    background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 37%, #f1f5f9 63%);
+    background-size: 400% 100%;
+    animation: shimmer 1.4s ease infinite;
+    border-radius: 12px;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* ── Success / Warning Boxes ─────────────────── */
+.success-box {
+    background: rgba(249, 115, 22, 0.04);
+    border: 1px solid rgba(249, 115, 22, 0.18);
+    padding: 2rem 2.5rem;
+    border-radius: var(--radius-lg);
+    text-align: center;
+    color: #065f46;
+    margin-top: 1.5rem;
+}
+
+.success-box p {
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.warning-box {
+    background: rgba(245, 158, 11, 0.05);
+    border: 1px solid rgba(245, 158, 11, 0.2);
+    padding: 2.5rem;
+    border-radius: var(--radius-lg);
+    text-align: center;
+    color: #92400e;
+}
+
+/* ── Interview Question Cards ────────────────── */
+.interview-q-card {
+    background: #fafafa;
+    border: 1px solid #e8e8e8;
+    padding: 1.75rem 2rem;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.interview-q-card:hover {
+    border-color: var(--primary-light, #fb923c);
+    background: white;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.q-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.q-header label {
+    font-size: 0.95rem;
+    color: #1e293b;
+    line-height: 1.5;
+}
+
+.badge {
+    padding: 0.35rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    width: fit-content;
+    letter-spacing: 0.06em;
+}
+
+.badge-tech {
+    background: rgba(249, 115, 22, 0.1);
+    color: var(--primary);
+}
+
+.badge-hr {
+    background: rgba(236, 72, 153, 0.1);
+    color: #be185d;
+}
+
+.input-with-voice {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.input-with-voice textarea {
+    flex: 1;
+    resize: none;
+    border: 1.5px solid #dfe4ea;
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    font-size: 0.9rem;
+    font-family: inherit;
+    transition: border-color 0.2s;
+    line-height: 1.55;
+}
+
+.input-with-voice textarea:focus {
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.08);
+}
+
+.voice-btn {
+    background: #f8fafc;
+    border: 1.5px solid #dfe4ea;
+    border-radius: 50%;
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.voice-btn:hover {
+    background: #fff0e6;
+    border-color: var(--primary);
+    transform: scale(1.08);
+}
+
+.voice-btn.listening {
+    background: #fee2e2;
+    border-color: #ef4444;
+    animation: pulse 1.5s infinite;
+}
+
+.listening-text {
+    color: #ef4444;
+    font-size: 0.78rem;
+    margin-top: 6px;
+    font-weight: 600;
+    animation: textPulse 1.5s infinite;
+}
+
+.notice-box {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin: 1.5rem 0;
+    text-align: center;
+}
+
+.notice-box small {
+    color: #92400e;
+    font-size: 0.82rem;
+    font-weight: 500;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4);
+    }
+
+    70% {
+        transform: scale(1.1);
+        box-shadow: 0 0 0 10px rgba(239, 68, 68, 0);
+    }
+
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+    }
+}
+
+/* ── AI Resume Upload ────────────────────────── */
+.upload-container {
+    margin: 2rem 0;
+}
+
+.upload-dropzone {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+    border: 2px dashed #cbd5e1;
+    border-radius: 16px;
+    background: #fafbfc;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.upload-dropzone:hover {
+    border-color: var(--primary);
+    background: #fff7ed;
+    box-shadow: 0 6px 20px rgba(249, 115, 22, 0.08);
+}
+
+.upload-dropzone.loading {
+    border-style: solid;
+    cursor: wait;
+}
+
+.upload-dropzone.dragging {
+    border-color: var(--primary);
+    background: rgba(249, 115, 22, 0.05);
+    transform: scale(1.02);
+    border-style: solid;
+}
+
+.upload-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* ── Resume Analysis Results ─────────────────── */
+.analysis-results {
+    background: white;
+    padding: 2rem 2.5rem;
+    border-radius: 16px;
+    border: 1px solid #e8e8e8;
+    margin-top: 2rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.analysis-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .analysis-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .process-container {
+        padding: 1.5rem;
+        margin: 1rem;
+    }
+
+    .options {
+        grid-template-columns: 1fr;
+    }
+}
+
+.chart-preview {
+    background: #fafbfc;
+    padding: 1.5rem;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.chart-caption {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    margin-top: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.score-meter {
+    margin-bottom: 1.75rem;
+}
+
+.meter-label {
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+    color: var(--text-main);
+    font-size: 0.9rem;
+}
+
+.meter-bar {
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 0.4rem;
+}
+
+.meter-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f97316, #fb923c);
+    border-radius: 5px;
+    transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.meter-value {
+    text-align: right;
+    font-weight: 800;
+    color: var(--primary);
+    font-size: 1.2rem;
+}
+
+.skills-detected {
+    margin-bottom: 1.5rem;
+}
+
+.skills-detected p {
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tag {
+    background: rgba(249, 115, 22, 0.08);
+    color: var(--primary);
+    padding: 0.35rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    border: 1px solid rgba(249, 115, 22, 0.12);
+}
+
+.loader-ai {
+    font-weight: 700;
+    color: var(--primary);
+    animation: textPulse 1.5s infinite;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+@keyframes textPulse {
+    0% {
+        opacity: 0.5;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.5;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

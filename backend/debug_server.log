@@ -1,0 +1,182 @@
+Replacing localhost with 127.0.0.1 in MongoDB URI to prefer IPv4
+Attempting to connect to MongoDB at: mongodb://127.0.0.1:27017/careervista
+(node:10872) [MONGODB DRIVER] Warning: useNewUrlParser is a deprecated option: useNewUrlParser has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:10872) [MONGODB DRIVER] Warning: useUnifiedTopology is a deprecated option: useUnifiedTopology has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+Server is running on port 5002
+MongoDB Connected: 127.0.0.1
+Login attempt: divijasri2122@gmail.com
+User found: divijasri2122@gmail.com
+Password match: false
+Password mismatch
+Decoded Token: { id: '69ae4ee2161f5e50f3070d10', role: 'recruiter', iat: 1773056052 }
+Access Granted for role: recruiter
+--- NEW JOB CREATE ATTEMPT ---
+Request Body: {
+  "title": "Software Engineer",
+  "companyName": "TechCorp",
+  "description": "Exciting role for a software engineer with strong coding skills.",
+  "location": "Hyderabad",
+  "jobType": "full-time",
+  "deadline": "2025-12-31",
+  "salary": {
+    "min": 500000,
+    "max": 1200000
+  },
+  "requirements": {
+    "minCGPA": 7,
+    "minAptitudeScore": 60,
+    "requiredSkills": [
+      "JavaScript",
+      "React"
+    ]
+  },
+  "interviewQuestions": [
+    "Tell me about yourself",
+    "Why do you want this job?"
+  ],
+  "screeningRounds": [
+    {
+      "name": "Aptitude Test",
+      "order": 1,
+      "status": "active"
+    },
+    {
+      "name": "Technical Interview",
+      "order": 2,
+      "status": "active"
+    },
+    {
+      "name": "HR Interview",
+      "order": 3,
+      "status": "active"
+    }
+  ]
+}
+User: { id: '69ae4ee2161f5e50f3070d10', role: 'recruiter' }
+Decoded Token: {
+  id: '657890123456789012345678',
+  role: 'admin',
+  iat: 1773056159,
+  exp: 1773660959
+}
+Admin Backdoor Triggered in Middleware
+Access Granted for role: admin
+--- NEW JOB CREATE ATTEMPT ---
+Request Body: {
+  "title": "Admin Test Job",
+  "companyName": "AdminCorp",
+  "description": "Testing job creation as admin",
+  "location": "Delhi",
+  "jobType": "full-time",
+  "deadline": "2025-12-31",
+  "salary": {
+    "min": 600000,
+    "max": 1000000
+  },
+  "requirements": {
+    "minCGPA": 6,
+    "minAptitudeScore": 50,
+    "requiredSkills": [
+      "Python",
+      "Django"
+    ]
+  },
+  "interviewQuestions": [
+    "Tell me about yourself"
+  ],
+  "screeningRounds": [
+    {
+      "name": "Aptitude Test",
+      "order": 1,
+      "status": "active"
+    }
+  ]
+}
+User: { id: '657890123456789012345678', role: 'admin' }
+Login attempt: admin@careervista.com
+Admin Backdoor Triggered
+Decoded Token: {
+  id: '657890123456789012345678',
+  role: 'admin',
+  iat: 1773056199,
+  exp: 1773660999
+}
+Admin Backdoor Triggered in Middleware
+Access Granted for role: admin
+--- NEW JOB CREATE ATTEMPT ---
+Request Body: {
+  "title": "Admin Web Job",
+  "companyName": "TestCo",
+  "description": "Test from admin login flow",
+  "location": "Mumbai",
+  "jobType": "full-time",
+  "deadline": "2025-12-31",
+  "salaryMin": "",
+  "salaryMax": "",
+  "salary": {},
+  "requirements": {
+    "minCGPA": 0,
+    "minAptitudeScore": 0,
+    "requiredSkills": []
+  },
+  "interviewQuestions": [
+    "Tell me about yourself",
+    "Why do you want this job?"
+  ],
+  "screeningRounds": [
+    {
+      "name": "Aptitude Test",
+      "order": 1,
+      "status": "active"
+    },
+    {
+      "name": "Technical Interview",
+      "order": 2,
+      "status": "active"
+    },
+    {
+      "name": "HR Interview",
+      "order": 3,
+      "status": "active"
+    }
+  ]
+}
+User: { id: '657890123456789012345678', role: 'admin' }
+Login attempt: divijasri2122@gmail.com
+User found: divijasri2122@gmail.com
+Password match: true
+Decoded Token: {
+  id: '69ae4ee2161f5e50f3070d10',
+  role: 'recruiter',
+  iat: 1773056277,
+  exp: 1773661077
+}
+Access Granted for role: recruiter
+--- NEW JOB CREATE ATTEMPT ---
+Request Body: {
+  "title": "Recruiter Login Job",
+  "companyName": "ABC",
+  "description": "Testing after password reset",
+  "location": "Hyderabad",
+  "jobType": "full-time",
+  "deadline": "2025-12-31",
+  "requirements": {
+    "minCGPA": 7,
+    "minAptitudeScore": 60,
+    "requiredSkills": [
+      "JavaScript"
+    ]
+  },
+  "interviewQuestions": [
+    "Tell me about yourself"
+  ],
+  "screeningRounds": [
+    {
+      "name": "Aptitude Test",
+      "order": 1,
+      "status": "active"
+    }
+  ]
+}
+User: { id: '69ae4ee2161f5e50f3070d10', role: 'recruiter' }

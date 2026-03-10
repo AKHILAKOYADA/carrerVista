@@ -1,0 +1,192 @@
+.voice-recorder {
+    background: rgba(139, 92, 246, 0.05);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(139, 92, 246, 0.3);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.recorder-display {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.recorder-timer {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #a78bfa;
+    font-family: 'Courier New', monospace;
+    margin-bottom: 12px;
+    letter-spacing: 4px;
+}
+
+.recorder-status {
+    font-size: 1rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.status-recording {
+    color: #ec4899;
+    animation: pulse 1s infinite;
+}
+
+.status-ready {
+    color: #a78bfa;
+}
+
+.status-idle {
+    color: #a0aec0;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.6;
+    }
+}
+
+.recorder-controls {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.btn-record,
+.btn-stop,
+.btn-reset,
+.btn-ready {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    min-width: 140px;
+}
+
+.btn-record {
+    background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 50%, #a78bfa 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+}
+
+.btn-record:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(139, 92, 246, 0.6);
+}
+
+.btn-record:active {
+    transform: scale(0.98);
+}
+
+.btn-stop {
+    background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4);
+}
+
+.btn-stop:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(236, 72, 153, 0.6);
+}
+
+.btn-stop:active {
+    transform: scale(0.98);
+}
+
+.btn-reset {
+    background: linear-gradient(135deg, #a78bfa 0%, #8b5cf6 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(167, 139, 250, 0.4);
+}
+
+.btn-reset:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(167, 139, 250, 0.6);
+}
+
+.btn-reset:active {
+    transform: scale(0.98);
+}
+
+.btn-ready {
+    background: linear-gradient(135deg, #ec4899 0%, #a78bfa 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+    cursor: not-allowed;
+}
+
+.btn-record:disabled,
+.btn-stop:disabled,
+.btn-reset:disabled,
+.btn-ready:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.audio-playback {
+    margin-bottom: 20px;
+    padding: 16px;
+    background: rgba(139, 92, 246, 0.1);
+    border-left: 4px solid #a78bfa;
+    border-radius: 8px;
+}
+
+.audio-playback label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #a78bfa;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.audio-playback audio {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.recorder-info {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 16px;
+}
+
+@media (max-width: 768px) {
+    .voice-recorder {
+        padding: 16px;
+    }
+
+    .recorder-timer {
+        font-size: 2rem;
+    }
+
+    .recorder-controls {
+        gap: 8px;
+    }
+
+    .btn-record,
+    .btn-stop,
+    .btn-reset,
+    .btn-ready {
+        min-width: 120px;
+        padding: 10px 16px;
+        font-size: 0.85rem;
+    }
+}
